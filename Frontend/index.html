@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product CRUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Product CRUD</h2>
+
+
+<div id="loginBox">
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+
+<div id="adminPanel" style="display:none;">
+
+  <input type="text" id="name" placeholder="Product Name">
+  <input type="number" id="price" placeholder="Price">
+  <input type="text" id="category" placeholder="Category">
+
+  <button onclick="addProduct()">Add Product</button>
+  <button onclick="logout()">Logout</button>
+
+  <h3>Product List</h3>
+  <div id="list"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

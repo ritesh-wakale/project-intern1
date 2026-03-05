@@ -1,0 +1,74 @@
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:#f4f6f9;
+  padding:40px;
+  margin:0;
+}
+
+h2{
+  margin-bottom:20px;
+  color:#333;
+}
+
+h3{
+  margin-top:30px;
+  color:#444;
+}
+
+/* input fields */
+input{
+  padding:10px;
+  margin:5px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  outline:none;
+  transition:0.2s;
+}
+
+input:focus{
+  border-color:#4CAF50;
+  box-shadow:0 0 3px rgba(0,0,0,0.1);
+}
+
+/* buttons */
+button{
+  padding:8px 14px;
+  margin:5px;
+  border:none;
+  border-radius:6px;
+  background:#4CAF50;
+  color:white;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+button:hover{
+  background:#43a047;
+}
+
+/* product card */
+#list div{
+  background:white;
+  padding:12px;
+  margin-bottom:10px;
+  border-radius:8px;
+  box-shadow:0 2px 5px rgba(0,0,0,0.08);
+}
+
+/* edit button */
+button:nth-child(1){
+  background:#2196F3;
+}
+
+button:nth-child(1):hover{
+  background:#1976d2;
+}
+
+/* delete button */
+button:nth-child(2){
+  background:#e53935;
+}
+
+button:nth-child(2):hover{
+  background:#c62828;
+}
